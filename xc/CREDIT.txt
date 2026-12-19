@@ -1,0 +1,2 @@
+Sonograms of recordings on xeno-canto (https://xeno-canto.org).
+Each recording keeps its recordist and its licence: index.json gives, per species, the XC number (https://xeno-canto.org/<nr>), the recordist (by) and the licence (lic).
